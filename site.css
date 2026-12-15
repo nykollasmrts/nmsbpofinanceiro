@@ -352,3 +352,23 @@ h3 { font-weight: 700 !important; }
   .final-in::before { width: 160px; top: -90px; }
   .muda-linha { background: #FFFFFF; border-color: #E3EAF1 !important; border-radius: 24px !important; }
 }
+
+/* =====================================================================
+   Marca Nykollas NM$ (15/12/2026), a mesma do app
+   Logo nova e cores da marca: marinho #0A2342, dourado #D4AF37 e
+   azul claro #AFC6DD. Os arquivos da marca ficam na pasta marca/ do app.
+   ===================================================================== */
+:root { --azul: #0A2342; --azul-claro: #AFC6DD; --marinho: #0A2342; --sol: #D4AF37;
+  --azul-s: #E3EBF4; --azul-t: #0A2342; --sol-s: #F7EFD6; --sol-t: #6B5512; }
+.site-header { background: rgba(10,35,66,0.97) !important; }
+.site-header.rolou { box-shadow: 0 8px 26px rgba(10,35,66,0.28); }
+.nav-link:hover { background: #16355C; }
+.menu-btn { background: #16355C; border-color: #22446E; }
+.btn-topo { background: var(--sol) !important; color: var(--marinho) !important; }
+.btn-topo:hover { background: #E0C25A !important; }
+.btn-sol:hover { background: #E0C25A !important; }
+.hero-in::after { opacity: 0.35; }
+.hero-in p { color: #DCE6F1 !important; }
+.muda-linha:hover .muda-depois { box-shadow: 0 14px 30px rgba(10,35,66,0.30); }
+.card-dark:hover { box-shadow: 0 18px 40px rgba(10,35,66,0.35); }
+@media (max-width: 640px) { .logo img { height: 38px !important; } }
