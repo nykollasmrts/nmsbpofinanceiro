@@ -1,4 +1,4 @@
-/* NMS · interações do site (sem bibliotecas, sem atraso) */
+/* NM Financeiro · interações do site (sem bibliotecas, sem atraso) */
 (function () {
   var doc = document.documentElement;
   var header = document.getElementById("topo");
